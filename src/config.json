@@ -1,0 +1,21 @@
+{
+  "ListenAddress": "0.0.0.0",
+  "FeslPorts": [ 18201 ],
+  "TheaterPort": 18336,
+  "TheaterAddress": "127.0.0.1",
+  "RelayEnabled": true,
+  "RelayAddress": "",
+  "RelayPortBase": 20000,
+  "RelayPortCount": 500,
+  "RelayCaptureFile": "",
+  "RebroadcasterEnabled": true,
+  "RebroadcasterAddress": "",
+  "RebroadcasterPort": 21000,
+  "RebroadcasterPortCount": 1,
+  "RebroadcasterMeshMode": 0,
+  "RebroadcasterMaxPlayers": 12,
+  "RebroadcasterSearchFallback": "NoServer",
+  "RebroadcasterCreateMode": "Join",
+  "LogFile": "server.log",
+  "LogLevel": "Info"
+}
